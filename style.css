@@ -1,0 +1,263 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+    line-height: 1.6;
+}
+
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #0f172a;
+    padding: 14px 5vw;
+}
+
+.brand {
+    width: 170px;
+}
+
+.brand img {
+    width: 100%;
+    height: auto;
+}
+
+.main-nav ul {
+    list-style: none;
+}
+
+.main-nav ul li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+.main-nav ul li a {
+    display: inline-block;
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+
+.hero {
+    height: 90vh;
+    min-height: 480px;
+
+    margin-top: 70px;
+
+    background-image:
+        linear-gradient(
+            rgba(15, 23, 42, 0.45),
+            rgba(15, 23, 42, 0.45)
+        ),
+        url("./images/hero.jpg");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    text-align: center;
+    color: #f8fafc;
+
+    padding: 9vw 12vw;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    line-height: 1.3;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero .lead {
+    max-width: 650px;
+    margin: 25px auto 28px;
+
+    color: #cbd5e1;
+    font-size: 1rem;
+}
+
+.hero a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 0.9em 1.8em;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.hero .btn {
+    background-color: #38bdf8;
+    color: #0f172a;
+    margin-right: 10px;
+}
+
+.hero .btn-outline {
+    background-color: transparent;
+    color: #f8fafc;
+    border: 1px solid #f8fafc;
+}
+
+
+.features {
+    background-color: #f8fafc;
+    padding: 55px 5vw 65px;
+}
+
+.features .container {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.features .container h2 {
+    width: 100%;
+    font-size: 1.7rem;
+    margin-bottom: 5px;
+}
+
+.features .container .section-sub {
+    width: 100%;
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-height: 165px;
+    margin: 32px 1% 0;
+    padding: 24px;
+    text-align: left;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.card span {
+    color: #6366f1;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.card h3 {
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+.card p {
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+
+
+.card-1 {
+    border-top: 4px solid #6366f1;
+}
+
+.card-2 {
+    border-top: 4px solid #38bdf8;
+}
+
+.card-3 {
+    border-top: 4px solid #ec4899;
+}
+
+
+.skills {
+    background-color: #ffffff;
+    padding: 45px 5vw 65px;
+    text-align: center;
+}
+
+.skills h2 {
+    font-size: 1.7rem;
+    margin-bottom: 25px;
+}
+
+.skills ul {
+    list-style: none;
+}
+
+.skills ul li {
+    display: inline-block;
+    background-color: #6366f118;
+    color: #6366f1;
+    padding: 0.5em 1.2em;
+    margin: 0 5px 10px;
+    border-radius: 25px;
+    border: 1px solid #6366f155;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+
+.promo {
+    display: none;
+}
+
+.ghost {
+    visibility: hidden;
+}
+
+
+.cta {
+    background: linear-gradient( to right, #6366f1, #38bdf8);
+    text-align: center;
+    padding: 50px 5vw 55px;
+    color: #f8fafc;
+}
+
+.cta h2 {
+    font-size: 1.7rem;
+}
+
+.cta p {
+    color: #f8fafc;
+    opacity: 0.8;
+    margin: 10px 0 25px;
+    font-size: 0.95rem;
+}
+
+.cta a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #ffffff;
+    color: #6366f1;
+    padding: 0.8em 2em;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    background-color: #0f172a;
+    color: #94a3b8;
+
+    padding: 20px 5vw;
+
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
